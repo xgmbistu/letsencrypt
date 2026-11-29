@@ -1,0 +1,235 @@
+{
+  "generator": "wally-codewiki",
+  "language": "zh-CN",
+  "workspaceMode": "single-repo",
+  "generatedAt": "2026-11-29T16:00:00Z",
+  "commitHash": "f9d25fda994ed197633912568b05253463bbedfd",
+  "branch": "chore/wally-init-20261129-c32026",
+  "mode": "full",
+  "pageCount": 34,
+  "skippedHumanPages": [],
+  "driftWarnings": [],
+  "pageOrder": [
+    "INDEX.md",
+    "architecture/index.md",
+    "architecture/module-dep-matrix.md",
+    "architecture/token-collector-hooks.md",
+    "architecture/token-report-cli.md",
+    "architecture/wally-sop-cli.md",
+    "business/domain-models/codex-state.md",
+    "business/domain-models/index.md",
+    "business/domain-models/install-state.md",
+    "business/domain-models/sop-task.md",
+    "business/domain-models/token-store.md",
+    "business/index.md",
+    "business/wf-docker-image.md",
+    "business/wf-sop-routing.md",
+    "business/wf-task-bootstrap.md",
+    "business/wf-token-collection.md",
+    "business/wf-token-report.md",
+    "contracts/api-reference.md",
+    "contracts/configuration.md",
+    "contracts/error-codes.md",
+    "integrations/downstream/codex-runtime.md",
+    "integrations/downstream/git-cli.md",
+    "integrations/downstream/token-ledger.md",
+    "integrations/index.md",
+    "integrations/topology-and-mapping.md",
+    "operations/boundary.md",
+    "operations/deployment-and-runtime.md",
+    "operations/dev-and-test.md",
+    "operations/pitfalls-and-adr.md",
+    "operations/runbook-and-observability.md",
+    "overview/business-architecture.md",
+    "overview/callchain-panorama.md",
+    "overview/glossary.md",
+    "overview/system-architecture.md"
+  ],
+  "fileToDocs": {
+    "Dockerfile": [
+      "architecture/index.md", "business/index.md", "business/wf-docker-image.md",
+      "contracts/api-reference.md", "integrations/downstream/git-cli.md", "integrations/index.md",
+      "operations/deployment-and-runtime.md", "operations/dev-and-test.md", "operations/pitfalls-and-adr.md",
+      "overview/business-architecture.md", "overview/callchain-panorama.md", "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    ".wally/scripts/create_task.py": [
+      "architecture/index.md", "architecture/module-dep-matrix.md", "architecture/wally-sop-cli.md",
+      "business/domain-models/index.md", "business/domain-models/install-state.md", "business/domain-models/sop-task.md",
+      "business/index.md", "business/wf-task-bootstrap.md", "contracts/api-reference.md",
+      "contracts/configuration.md", "contracts/error-codes.md", "operations/dev-and-test.md",
+      "operations/pitfalls-and-adr.md", "overview/business-architecture.md", "overview/callchain-panorama.md",
+      "overview/glossary.md", "overview/system-architecture.md"
+    ],
+    ".wally/scripts/sop_context.py": [
+      "architecture/index.md", "architecture/module-dep-matrix.md", "architecture/wally-sop-cli.md",
+      "business/domain-models/install-state.md", "business/domain-models/sop-task.md", "business/index.md",
+      "business/wf-sop-routing.md", "contracts/api-reference.md", "contracts/error-codes.md",
+      "integrations/downstream/git-cli.md", "integrations/index.md", "integrations/topology-and-mapping.md",
+      "operations/dev-and-test.md", "operations/pitfalls-and-adr.md", "operations/runbook-and-observability.md",
+      "overview/business-architecture.md", "overview/callchain-panorama.md", "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    ".codebuddy/hooks/_token_common.py": [
+      "architecture/index.md", "architecture/module-dep-matrix.md", "architecture/token-collector-hooks.md",
+      "business/domain-models/codex-state.md", "business/domain-models/index.md", "business/domain-models/token-store.md",
+      "business/index.md", "business/wf-token-collection.md", "business/wf-token-report.md",
+      "contracts/configuration.md", "contracts/error-codes.md", "integrations/downstream/codex-runtime.md",
+      "integrations/downstream/git-cli.md", "integrations/downstream/token-ledger.md", "integrations/index.md",
+      "integrations/topology-and-mapping.md", "operations/deployment-and-runtime.md", "operations/dev-and-test.md",
+      "operations/pitfalls-and-adr.md", "operations/runbook-and-observability.md",
+      "overview/business-architecture.md", "overview/callchain-panorama.md", "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    ".codebuddy/hooks/stop_token_collect.py": [
+      "architecture/index.md", "architecture/module-dep-matrix.md", "architecture/token-collector-hooks.md",
+      "business/wf-token-collection.md", "contracts/configuration.md", "contracts/error-codes.md",
+      "integrations/downstream/token-ledger.md", "integrations/index.md", "integrations/topology-and-mapping.md",
+      "operations/runbook-and-observability.md", "overview/callchain-panorama.md"
+    ],
+    ".codex/hooks/codex_token_collect.py": [
+      "architecture/index.md", "architecture/module-dep-matrix.md", "architecture/token-collector-hooks.md",
+      "architecture/token-report-cli.md", "business/domain-models/codex-state.md", "business/domain-models/index.md",
+      "business/domain-models/token-store.md", "business/wf-token-collection.md", "business/wf-token-report.md",
+      "contracts/configuration.md", "contracts/error-codes.md", "integrations/downstream/codex-runtime.md",
+      "integrations/downstream/git-cli.md", "integrations/downstream/token-ledger.md", "integrations/index.md",
+      "integrations/topology-and-mapping.md", "operations/deployment-and-runtime.md", "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md", "overview/callchain-panorama.md", "overview/system-architecture.md"
+    ],
+    ".cursor/hooks/cursor_token_collect.py": [
+      "architecture/index.md", "architecture/module-dep-matrix.md", "architecture/token-collector-hooks.md",
+      "business/domain-models/token-store.md", "business/wf-token-collection.md", "contracts/configuration.md",
+      "integrations/downstream/token-ledger.md", "integrations/index.md", "integrations/topology-and-mapping.md",
+      "overview/callchain-panorama.md"
+    ],
+    ".claude/hooks/claude_token_collect.py": [
+      "architecture/index.md", "architecture/module-dep-matrix.md", "architecture/token-collector-hooks.md",
+      "business/wf-token-collection.md", "contracts/configuration.md", "integrations/downstream/git-cli.md",
+      "integrations/downstream/token-ledger.md", "integrations/topology-and-mapping.md"
+    ],
+    ".codebuddy/scripts/token_report.py": [
+      "architecture/index.md", "architecture/module-dep-matrix.md", "architecture/token-report-cli.md",
+      "business/domain-models/codex-state.md", "business/domain-models/sop-task.md", "business/domain-models/token-store.md",
+      "business/index.md", "business/wf-token-report.md", "contracts/api-reference.md",
+      "contracts/configuration.md", "contracts/error-codes.md", "integrations/downstream/codex-runtime.md",
+      "integrations/downstream/git-cli.md", "integrations/downstream/token-ledger.md", "integrations/index.md",
+      "integrations/topology-and-mapping.md", "operations/dev-and-test.md", "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md", "overview/business-architecture.md", "overview/callchain-panorama.md",
+      "overview/glossary.md", "overview/system-architecture.md"
+    ],
+    ".wally/install-state.json": [
+      "architecture/index.md", "architecture/wally-sop-cli.md", "business/domain-models/index.md",
+      "business/domain-models/install-state.md", "business/wf-docker-image.md", "business/wf-task-bootstrap.md",
+      "contracts/configuration.md", "operations/deployment-and-runtime.md", "operations/pitfalls-and-adr.md",
+      "overview/glossary.md", "overview/system-architecture.md"
+    ],
+    ".codebuddy/settings.json": [
+      "architecture/token-collector-hooks.md", "business/wf-token-collection.md", "contracts/api-reference.md"
+    ],
+    ".codex/hooks.json": [
+      "architecture/token-collector-hooks.md", "business/wf-sop-routing.md", "contracts/api-reference.md",
+      "integrations/downstream/codex-runtime.md"
+    ],
+    ".cursor/hooks.json": [
+      "architecture/token-collector-hooks.md", "business/wf-token-collection.md", "contracts/api-reference.md"
+    ],
+    ".claude/settings.json": [
+      "architecture/token-collector-hooks.md", "contracts/api-reference.md"
+    ],
+    ".codex/scripts/token_report.py": [
+      "architecture/token-report-cli.md"
+    ],
+    ".claude/scripts/token_report.py": [
+      "architecture/token-report-cli.md"
+    ],
+    ".wally/versions/3f84e7245abcc75d/core/workflow.md": [
+      "architecture/wally-sop-cli.md", "business/wf-sop-routing.md", "overview/business-architecture.md"
+    ],
+    ".wally/versions/3f84e7245abcc75d/core/gates.md": [
+      "architecture/wally-sop-cli.md", "business/wf-token-report.md"
+    ],
+    ".wally/config.json": [
+      "architecture/wally-sop-cli.md", "business/domain-models/index.md", "business/domain-models/install-state.md",
+      "business/index.md", "business/wf-docker-image.md", "business/wf-sop-routing.md",
+      "business/wf-task-bootstrap.md", "contracts/configuration.md", "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md", "operations/pitfalls-and-adr.md", "operations/runbook-and-observability.md",
+      "overview/business-architecture.md"
+    ],
+    ".wally/versions/3f84e7245abcc75d/plans-template/00-overview.md": [
+      "business/domain-models/sop-task.md", "business/wf-task-bootstrap.md"
+    ],
+    "README.md": [
+      "business/wf-docker-image.md", "operations/deployment-and-runtime.md"
+    ],
+    ".wally/core/scope.md": [
+      "business/wf-sop-routing.md"
+    ],
+    ".wally/profiles/project.md": [
+      "operations/dev-and-test.md"
+    ]
+  },
+  "repoDeps": [],
+  "externalReferencePages": [
+    "apis/index.md", "apis/_template.md", "sqls/README.md", "unittest/unittest.md",
+    "integration_test/integration_test.md", "devops/env.md", "devops/test-env-deploy.md"
+  ],
+  "moduleTree": [
+    {
+      "page": "architecture/wally-sop-cli.md",
+      "sourcePaths": [".wally/scripts/create_task.py", ".wally/scripts/sop_context.py"],
+      "dependsOn": ["architecture/module-dep-matrix.md"],
+      "usedBy": ["business/wf-task-bootstrap.md", "business/wf-sop-routing.md", "contracts/api-reference.md"]
+    },
+    {
+      "page": "architecture/token-collector-hooks.md",
+      "sourcePaths": [".codebuddy/hooks/stop_token_collect.py", ".claude/hooks/claude_token_collect.py", ".cursor/hooks/cursor_token_collect.py", ".codex/hooks/codex_token_collect.py", ".codebuddy/hooks/_token_common.py"],
+      "dependsOn": ["integrations/downstream/token-ledger.md", "integrations/downstream/codex-runtime.md"],
+      "usedBy": ["business/wf-token-collection.md", "contracts/api-reference.md"]
+    },
+    {
+      "page": "architecture/token-report-cli.md",
+      "sourcePaths": [".codebuddy/scripts/token_report.py", ".codex/scripts/token_report.py", ".claude/scripts/token_report.py"],
+      "dependsOn": ["integrations/downstream/codex-runtime.md"],
+      "usedBy": ["business/wf-token-report.md"]
+    },
+    {
+      "page": "integrations/downstream/token-ledger.md",
+      "sourcePaths": [".codebuddy/hooks/_token_common.py"],
+      "dependsOn": [],
+      "usedBy": ["integrations/topology-and-mapping.md", "business/wf-token-collection.md", "business/wf-token-report.md"]
+    },
+    {
+      "page": "integrations/downstream/git-cli.md",
+      "sourcePaths": [".wally/scripts/sop_context.py", ".codebuddy/hooks/_token_common.py", "Dockerfile"],
+      "dependsOn": [],
+      "usedBy": ["business/wf-sop-routing.md", "business/wf-docker-image.md"]
+    },
+    {
+      "page": "integrations/downstream/codex-runtime.md",
+      "sourcePaths": [".codex/hooks/codex_token_collect.py"],
+      "dependsOn": ["integrations/downstream/token-ledger.md"],
+      "usedBy": ["business/wf-token-collection.md", "business/wf-token-report.md"]
+    },
+    {
+      "page": "operations/deployment-and-runtime.md",
+      "sourcePaths": ["Dockerfile", "README.md", ".wally/config.json"],
+      "dependsOn": [],
+      "usedBy": ["business/wf-docker-image.md", "operations/boundary.md"]
+    }
+  ],
+  "verification": {
+    "passed": true,
+    "unresolvedRefs": 0,
+    "truncatedPages": 0,
+    "duplicatePairs": 0,
+    "placeholderHits": 0,
+    "mermaidPieCount": 0,
+    "gates": {
+      "G1_header_human_and_meta": "PASS",
+      "G2_coverage_and_contracts": "PASS",
+      "G3_closure_and_anchoring": "PASS",
+      "G4_depth_dedup_and_lang": "PASS",
+      "G5_mermaid_safety": "PASS"
+    }
+  }
+}

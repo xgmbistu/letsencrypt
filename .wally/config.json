@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "",
+    "guide": "",
+    "verify": "",
+    "rollback": "",
+    "readiness": "pending",
+    "gaps": [
+      "No concrete deployment command: README only shows a docker run template with unresolved placeholders (<container-name>, <store-path>, <network-name>, VERSION).",
+      "No verify command documented in the candidate files.",
+      "No rollback command documented in the candidate files.",
+      "Target environment, network and image version are not specified."
+    ]
+  },
+  "it": {
+    "command": "",
+    "guide": "",
+    "success_criteria": "",
+    "readiness": "pending",
+    "gaps": [
+      "No concrete integration test command documented; only a letsencrypt-auto certonly example with an unresolved ${DOMAIN_NAME} variable.",
+      "No measurable success criteria; README only states certificates are requested and saved to <store-path>.",
+      "Credential/email registration method is not specified (the example uses --register-unsafely-without-email)."
+    ]
+  }
+}
